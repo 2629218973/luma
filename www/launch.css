@@ -1,0 +1,6 @@
+/* Composite the home content underneath while the native cover is still visible. */
+#launch{position:fixed;inset:0;z-index:80;overflow:hidden;background:#0d0e12;outline:none;cursor:default;opacity:.992;will-change:opacity}
+#launch:active{scale:1}
+#launch .sky{position:absolute;inset:0;object-fit:fill}
+/* Match LaunchCover's 400 × 256 design box with a 236.83px wordmark. */
+#launch .signature{position:relative;width:clamp(248.28px,29.411765vw,400px);height:auto;will-change:transform}

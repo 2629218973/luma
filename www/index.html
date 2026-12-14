@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; img-src 'self' https://art.local data:; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>映屿</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="views.css">
+  <link rel="stylesheet" href="launch.css">
+  <script defer src="icons.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="library.js"></script>
+  <script defer src="events.js"></script>
+</head>
+<body>
+  <button id="launch" aria-label="映屿 · 跳过启动动画">
+    <img src="assets/dawn.png" alt="" class="sky">
+    <img src="assets/signature.png" alt="映屿" class="signature">
+  </button>
+  <div id="ambient"></div>
+  <header id="top"></header>
+  <main id="page"></main>
+  <section id="overlay"></section>
+  <div id="popup"></div>
+  <aside id="toast" role="status"></aside>
+  <div id="tip"></div>
+  <div id="edges"></div>
+</body>
+</html>
